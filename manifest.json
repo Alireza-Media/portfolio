@@ -1,0 +1,16 @@
+{
+  "name": "Alireza Amin Ranjbar Portfolio",
+  "short_name": "Alireza Portfolio",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f0f0f",
+  "theme_color": "#ff6b00",
+  "description": "Portfolio of Alireza Amin Ranjbar - Data Analysis, Automation, BIM, Construction Tech.",
+  "icons": [
+    {
+      "src": "favicon.png",
+      "sizes": "64x64",
+      "type": "image/png"
+    }
+  ]
+}
